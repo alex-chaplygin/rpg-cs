@@ -31,6 +31,11 @@ namespace RPGLibrary
         public int atlasNumber;
 
         /// <summary>
+        /// Спрайт предмета
+        /// </summary>
+        public Sprite sprite;
+
+        /// <summary>
         /// Создает предмет
         /// </summary>
         /// <param name="name">Имя предмета</param>
